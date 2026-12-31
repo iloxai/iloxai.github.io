@@ -201,3 +201,17 @@ img,svg{max-width:100%}
   .photo-frame{padding-left:14px;padding-right:14px}
   .scan-head{padding-left:14px;padding-right:14px}
 }
+
+
+/* premium4 footer separation: last box never touches footer */
+main.sec{padding-bottom:84px}
+main.sec>.apps,main.sec>.cards,main.sec>.table,main.sec>.termbox,main.sec>.actions{margin-bottom:0}
+footer{margin-top:0;padding-top:38px}
+@media(max-width:900px){
+  main.sec{padding-bottom:72px}
+  footer{padding-top:34px;padding-bottom:42px}
+}
+@media(max-width:560px){
+  main.sec{padding-bottom:64px}
+  footer{padding-top:32px}
+}
