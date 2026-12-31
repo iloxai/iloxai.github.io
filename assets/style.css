@@ -39,7 +39,7 @@ body{-webkit-font-smoothing:auto;text-rendering:auto}
 h1{letter-spacing:-.02em}
 @media(max-width:560px){.mark{flex-basis:44px;width:44px;height:44px}.mark .mj-logo{width:44px;height:44px}}
 
-/* Real mumitul.com logo 2026-12-31: exact MJ path, no square, no shadow/filter/blur */
-.mark{background:transparent!important;border-radius:0!important;width:auto!important;height:48px!important;flex:0 0 auto!important}
-.mark .mj-logo{display:block;width:auto;height:48px;filter:none!important}
-@media(max-width:560px){.mark{height:44px!important}.mark .mj-logo{height:44px}}
+/* Real mumitul.com logo, slightly smaller 2026-12-31: exact MJ path, no square, no shadow/filter/blur */
+.mark{background:transparent!important;border-radius:0!important;width:auto!important;height:38px!important;flex:0 0 auto!important}
+.mark .mj-logo{display:block;width:auto;height:38px;filter:none!important}
+@media(max-width:560px){.mark{height:34px!important}.mark .mj-logo{height:34px}}
